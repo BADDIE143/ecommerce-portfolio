@@ -1,0 +1,152 @@
+[
+  {
+    "product_id": "83fbdf52-21a3-4b64-af45-76ff4437130b",
+    "product_name": "Nimbus Headphones M767",
+    "category": "electronics",
+    "brand": "Nimbus",
+    "orders": 2284,
+    "items": 2289,
+    "gmv": 4562205.9,
+    "avg_price": 1993.1
+  },
+  {
+    "product_id": "d27b9b19-b9a9-4ea7-8f5a-253a977fdc4d",
+    "product_name": "Nova Monitor A779",
+    "category": "electronics",
+    "brand": "Nova",
+    "orders": 2302,
+    "items": 2309,
+    "gmv": 4539932.71,
+    "avg_price": 1966.19
+  },
+  {
+    "product_id": "9086b2b2-6100-410b-9b9c-4db4109afcfa",
+    "product_name": "Apex P960 Smartwatch",
+    "category": "electronics",
+    "brand": "Apex",
+    "orders": 2328,
+    "items": 2329,
+    "gmv": 4511389.45,
+    "avg_price": 1937.05
+  },
+  {
+    "product_id": "7943b8ca-e76d-41b5-a01d-69e33614b774",
+    "product_name": "Orion P631 Tablet",
+    "category": "electronics",
+    "brand": "Orion",
+    "orders": 2271,
+    "items": 2272,
+    "gmv": 4504944.32,
+    "avg_price": 1982.81
+  },
+  {
+    "product_id": "0be8ed49-fc0e-4841-b19f-a668ade1a1aa",
+    "product_name": "Apex Headphones S938",
+    "category": "electronics",
+    "brand": "Apex",
+    "orders": 2302,
+    "items": 2305,
+    "gmv": 4489771.2,
+    "avg_price": 1947.84
+  },
+  {
+    "product_id": "3952c856-34d0-435b-9ebc-4e05532cb5ac",
+    "product_name": "Pulse X774 Smartwatch",
+    "category": "electronics",
+    "brand": "Pulse",
+    "orders": 2282,
+    "items": 2289,
+    "gmv": 4421386.62,
+    "avg_price": 1931.58
+  },
+  {
+    "product_id": "cbceed2a-2fef-4be6-9b8b-e6e3b03a6863",
+    "product_name": "Nova M311 Tablet",
+    "category": "electronics",
+    "brand": "Nova",
+    "orders": 2247,
+    "items": 2249,
+    "gmv": 4420881.79,
+    "avg_price": 1965.71
+  },
+  {
+    "product_id": "b19d2bb6-43a7-4ef8-9273-855ef5acf0dc",
+    "product_name": "Nimbus A208 Camera",
+    "category": "electronics",
+    "brand": "Nimbus",
+    "orders": 2328,
+    "items": 2331,
+    "gmv": 4411813.77,
+    "avg_price": 1892.67
+  },
+  {
+    "product_id": "95439579-e05b-41f1-8827-b6d78311cbb0",
+    "product_name": "Vertex X445 Tablet",
+    "category": "electronics",
+    "brand": "Vertex",
+    "orders": 2231,
+    "items": 2234,
+    "gmv": 4393898.22,
+    "avg_price": 1966.83
+  },
+  {
+    "product_id": "8a1b95bf-694e-44af-9ae4-af574fdcf0eb",
+    "product_name": "Nova P896 Camera",
+    "category": "electronics",
+    "brand": "Nova",
+    "orders": 2259,
+    "items": 2261,
+    "gmv": 4380416.18,
+    "avg_price": 1937.38
+  },
+  {
+    "product_id": "0726d086-56b4-4a93-8696-87ceee82dc51",
+    "product_name": "Apex Tablet X807",
+    "category": "electronics",
+    "brand": "Apex",
+    "orders": 2187,
+    "items": 2189,
+    "gmv": 4377671.65,
+    "avg_price": 1999.85
+  },
+  {
+    "product_id": "d3dd31c3-b005-4773-8ee5-e9d48b916f8c",
+    "product_name": "Apex M824 Monitor",
+    "category": "electronics",
+    "brand": "Apex",
+    "orders": 2321,
+    "items": 2323,
+    "gmv": 4341501.16,
+    "avg_price": 1868.92
+  },
+  {
+    "product_id": "e7fbc23d-039d-41ef-9312-03cd46caf568",
+    "product_name": "Vertex A533 Smartwatch",
+    "category": "electronics",
+    "brand": "Vertex",
+    "orders": 2223,
+    "items": 2224,
+    "gmv": 4320965.12,
+    "avg_price": 1942.88
+  },
+  {
+    "product_id": "c9b2a745-081b-4fc3-81f9-94a04e5ecdc9",
+    "product_name": "Orion Tablet X732",
+    "category": "electronics",
+    "brand": "Orion",
+    "orders": 2271,
+    "items": 2272,
+    "gmv": 4318799.36,
+    "avg_price": 1900.88
+  },
+  {
+    "product_id": "40f21514-fa42-466c-bc8b-d11b54d91bf9",
+    "product_name": "Vertex Monitor X498",
+    "category": "electronics",
+    "brand": "Vertex",
+    "orders": 2238,
+    "items": 2241,
+    "gmv": 4298305.23,
+    "avg_price": 1918.03
+  }
+]

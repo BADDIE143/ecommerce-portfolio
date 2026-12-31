@@ -1,0 +1,13 @@
+{
+  "orders": 933748.0,
+  "gmv": 910610632.36,
+  "freight": 223013223.54,
+  "order_total": 1133623855.9,
+  "aov": 975.22,
+  "customers": 276017.0,
+  "late_rate": 0.0986,
+  "avg_delivery_days": 7.76,
+  "items": 2054087,
+  "cancel_rate": 0.0663,
+  "avg_review": 4.03
+}

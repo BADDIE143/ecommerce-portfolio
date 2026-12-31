@@ -1,0 +1,146 @@
+[
+  {
+    "installments": 1,
+    "payment_type": "credit_card",
+    "payments": 52444,
+    "amount": 6257611.98
+  },
+  {
+    "installments": 1,
+    "payment_type": "debit_card",
+    "payments": 10352,
+    "amount": 1236462.59
+  },
+  {
+    "installments": 2,
+    "payment_type": "credit_card",
+    "payments": 44123,
+    "amount": 56047157.15
+  },
+  {
+    "installments": 2,
+    "payment_type": "debit_card",
+    "payments": 7298,
+    "amount": 7709359.52
+  },
+  {
+    "installments": 3,
+    "payment_type": "credit_card",
+    "payments": 44183,
+    "amount": 55925121.23
+  },
+  {
+    "installments": 3,
+    "payment_type": "debit_card",
+    "payments": 7218,
+    "amount": 8007124.03
+  },
+  {
+    "installments": 4,
+    "payment_type": "credit_card",
+    "payments": 43759,
+    "amount": 55736362.2
+  },
+  {
+    "installments": 4,
+    "payment_type": "debit_card",
+    "payments": 7302,
+    "amount": 7877890.85
+  },
+  {
+    "installments": 5,
+    "payment_type": "credit_card",
+    "payments": 43951,
+    "amount": 55461756.03
+  },
+  {
+    "installments": 5,
+    "payment_type": "debit_card",
+    "payments": 7264,
+    "amount": 7871955.66
+  },
+  {
+    "installments": 6,
+    "payment_type": "credit_card",
+    "payments": 44041,
+    "amount": 55955807.85
+  },
+  {
+    "installments": 6,
+    "payment_type": "debit_card",
+    "payments": 7244,
+    "amount": 7874192.01
+  },
+  {
+    "installments": 7,
+    "payment_type": "credit_card",
+    "payments": 43759,
+    "amount": 55161741.19
+  },
+  {
+    "installments": 7,
+    "payment_type": "debit_card",
+    "payments": 7359,
+    "amount": 7946599.62
+  },
+  {
+    "installments": 8,
+    "payment_type": "credit_card",
+    "payments": 43854,
+    "amount": 55496165.45
+  },
+  {
+    "installments": 8,
+    "payment_type": "debit_card",
+    "payments": 7362,
+    "amount": 7856833.02
+  },
+  {
+    "installments": 9,
+    "payment_type": "credit_card",
+    "payments": 44117,
+    "amount": 55812834.24
+  },
+  {
+    "installments": 9,
+    "payment_type": "debit_card",
+    "payments": 7380,
+    "amount": 7980802.64
+  },
+  {
+    "installments": 10,
+    "payment_type": "credit_card",
+    "payments": 43962,
+    "amount": 56137351.42
+  },
+  {
+    "installments": 10,
+    "payment_type": "debit_card",
+    "payments": 7360,
+    "amount": 8010508.76
+  },
+  {
+    "installments": 11,
+    "payment_type": "credit_card",
+    "payments": 44047,
+    "amount": 56383018.25
+  },
+  {
+    "installments": 11,
+    "payment_type": "debit_card",
+    "payments": 7564,
+    "amount": 8165266.66
+  },
+  {
+    "installments": 12,
+    "payment_type": "credit_card",
+    "payments": 44176,
+    "amount": 55845735.91
+  },
+  {
+    "installments": 12,
+    "payment_type": "debit_card",
+    "payments": 7331,
+    "amount": 7973944.23
+  }
+]

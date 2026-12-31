@@ -1,0 +1,44 @@
+[
+  {
+    "category": "electronics",
+    "gmv": 675627245.1,
+    "gross_profit": 122996956.84,
+    "margin_rate": 0.182
+  },
+  {
+    "category": "furniture",
+    "gmv": 102301066.3,
+    "gross_profit": 41599284.59,
+    "margin_rate": 0.4066
+  },
+  {
+    "category": "fashion",
+    "gmv": 63796005.21,
+    "gross_profit": 39849599.93,
+    "margin_rate": 0.6246
+  },
+  {
+    "category": "home_goods",
+    "gmv": 31772024.51,
+    "gross_profit": 15643500.34,
+    "margin_rate": 0.4924
+  },
+  {
+    "category": "auto",
+    "gmv": 19875727.54,
+    "gross_profit": 5103101.68,
+    "margin_rate": 0.2568
+  },
+  {
+    "category": "toys",
+    "gmv": 11840771.83,
+    "gross_profit": 6547021.27,
+    "margin_rate": 0.5529
+  },
+  {
+    "category": "books",
+    "gmv": 5397791.87,
+    "gross_profit": 2151164.75,
+    "margin_rate": 0.3985
+  }
+]

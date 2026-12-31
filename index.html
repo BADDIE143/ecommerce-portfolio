@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>美国电商数据分析作品集 | 2019–2025</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+  <!-- 左侧导航 -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">EC</div>
+      <div>
+        <div class="brand-title">E-Commerce Analytics</div>
+        <div class="brand-sub">MySQL · Python · ECharts</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#overview" class="active">销售总览</a>
+      <a href="#trend">时间趋势</a>
+      <a href="#category">品类与品牌</a>
+      <a href="#products">商品分析</a>
+      <a href="#customer">客户分析</a>
+      <a href="#seller">卖家分析</a>
+      <a href="#geo">地理分布</a>
+      <a href="#payment">支付分析</a>
+      <a href="#logistics">物流分析</a>
+      <a href="#review">评价分析</a>
+      <a href="#model">数据模型</a>
+      <a href="#sql">SQL 展示</a>
+      <a href="#about">关于项目</a>
+      <a href="#summary">总结分析</a>
+    </nav>
+    <div class="side-foot">
+      <div><strong>数据范围</strong> 2019-01 至 2025-12</div>
+      <div><strong>订单</strong> 1,000,000 行</div>
+      <div><strong>明细</strong> 2,199,819 行</div>
+      <div><strong>口径</strong> 默认仅已送达</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- 销售总览 -->
+    <section id="overview" class="section">
+      <div class="hero">
+        <div class="eyebrow">DATA ANALYTICS PORTFOLIO</div>
+        <h1>美国电商数据分析 <span>2019–2025</span></h1>
+        <p class="hero-desc">
+          基于 729 万行电商数据，使用 MySQL 8 建模与 SQL 分析，Python 导出，
+          ECharts 呈现销售、客户、卖家、地理、支付、物流与评价结果。
+        </p>
+        <div class="tags">
+          <span>MySQL 8</span><span>SQL</span><span>Python / pandas</span>
+          <span>ECharts</span><span>静态作品集</span>
+        </div>
+      </div>
+
+      <div id="kpi-grid" class="kpi-grid"></div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3>订单状态占比</h3>
+          <p class="panel-desc">全部 100 万订单：已送达 93.37%，取消 6.63%</p>
+          <div id="chartStatus" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>品类 GMV 占比</h3>
+          <p class="panel-desc">electronics 一个品类贡献 74.2% 的 GMV</p>
+          <div id="chartOverviewCategory" class="chart"></div>
+        </div>
+      </div>
+
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>GMV 9.11 亿，订单 93.37 万，客单价 975.22 元</div>
+        <div class="insight"><span class="dot red"></span>取消率 6.63%，延迟率 9.86%</div>
+        <div class="insight"><span class="dot green"></span>客户 27.6 万人，复购率 82.10%（合成数据特征）</div>
+      </div>
+    </section>
+
+    <!-- 时间趋势 -->
+    <section id="trend" class="section">
+      <div class="section-head">
+        <h2>时间趋势</h2>
+        <p>月度 GMV / 订单数与年度汇总：2019 年 1.06 亿 → 2025 年 2.48 亿，2025 同比 +18.1%。</p>
+      </div>
+      <div class="panel">
+        <h3>月度 GMV 与订单数</h3>
+        <div id="chartMonthly" class="chart chart-tall"></div>
+      </div>
+      <div class="panel">
+        <h3>年度 GMV 与客单价</h3>
+        <div id="chartYearly" class="chart"></div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>每年 11–12 月出现明显峰值（年末大促特征）</div>
+        <div class="insight"><span class="dot red"></span>2020–2021 年低谷是数据分布特征，不宜当作真实经营结论</div>
+      </div>
+    </section>
+
+    <!-- 品类与品牌 -->
+    <section id="category" class="section">
+      <div class="section-head">
+        <h2>品类与品牌</h2>
+        <p>electronics 贡献 74.2% GMV，但毛利率仅 18.2%；fashion 毛利率 62.5% 最高。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>品类 GMV 与累计占比（Pareto）</h3>
+          <div id="chartCategory" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>品类毛利率</h3>
+          <div id="chartMargin" class="chart"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>品牌 GMV Top 10</h3>
+        <p class="panel-desc">8 个品牌，前四名差距不大，品牌集中度较低</p>
+        <div id="chartBrand" class="chart"></div>
+      </div>
+    </section>
+
+    <!-- 商品分析 -->
+    <section id="products" class="section">
+      <div class="section-head">
+        <h2>商品分析</h2>
+        <p>Top 商品全部是 electronics；1000 元以上商品以 18.1% 的明细数贡献 59.3% GMV。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>商品 GMV Top 10</h3>
+          <div id="chartProducts" class="chart chart-tall"></div>
+        </div>
+        <div class="panel">
+          <h3>价格带分布</h3>
+          <div id="chartPriceBand" class="chart chart-tall"></div>
+        </div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>Nimbus Headphones M767 GMV 456.2 万元排名第一</div>
+        <div class="insight"><span class="dot green"></span>500 元以上商品合计贡献 78.1% GMV</div>
+      </div>
+    </section>
+
+    <!-- 客户分析 -->
+    <section id="customer" class="section">
+      <div class="section-head">
+        <h2>客户分析</h2>
+        <p>按 customer_unique_id 去重，共 276,017 个已送达订单客户；复购率 82.10%。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>RFM 分层</h3>
+          <p class="panel-desc">深色=重要客户，浅色=一般客户；蓝=价值、青=保持、绿=发展、橙=挽留</p>
+          <div id="chartRfm" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>客户下单次数分布</h3>
+          <p class="panel-desc">颜色越深表示下单次数越多（1 单、2–3 单、4–6 单、7–10 单、11 单以上）</p>
+          <div id="chartFreq" class="chart"></div>
+        </div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>重要价值客户 5.0 万人，平均 5.93 单、消费 7,982 元</div>
+        <div class="insight"><span class="dot red"></span>一般挽留客户 10.19 万人（36.9%），占比最大</div>
+        <div class="insight"><span class="dot orange"></span>重要保持 3.27 万人已 382 天未下单，建议召回</div>
+      </div>
+    </section>
+
+    <!-- 卖家分析 -->
+    <section id="seller" class="section">
+      <div class="section-head">
+        <h2>卖家分析</h2>
+        <p>500 个卖家，Top10 卖家 GMV 占比仅 2.12%，卖家结构高度分散。</p>
+      </div>
+      <div class="panel">
+        <h3>卖家 GMV Top 10（万元）</h3>
+        <div id="chartSellers" class="chart"></div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>第一名 Meyer-Roberts（NY）GMV 196.26 万元</div>
+        <div class="insight"><span class="dot green"></span>前十名之间差距很小，没有头部垄断</div>
+      </div>
+    </section>
+
+    <!-- 地理分布 -->
+    <section id="geo" class="section">
+      <div class="section-head">
+        <h2>地理分布</h2>
+        <p>CA、TX、FL、NY 四州合计贡献 70.53% GMV；各州延迟率都在 9.8%–10.0% 左右。</p>
+      </div>
+      <div class="panel">
+        <h3>州 GMV 与延迟率</h3>
+        <div id="chartGeo" class="chart"></div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>CA 2.29 亿（25.14%）排名第一</div>
+        <div class="insight"><span class="dot orange"></span>WA 平均配送 9.12 天最长，IL 7.08 天最短</div>
+      </div>
+    </section>
+
+    <!-- 支付分析 -->
+    <section id="payment" class="section">
+      <div class="section-head">
+        <h2>支付分析</h2>
+        <p>信用卡占支付金额 50.71%；分期只发生在信用卡/借记卡，其余 5 种支付方式全部为 1 期。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>支付方式金额</h3>
+          <div id="chartPayment" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>信用卡 / 借记卡分期数分布</h3>
+          <p class="panel-desc">只有 credit_card、debit_card 支持分期；其余 5 种支付方式全部为 1 期（521,921 笔）</p>
+          <div id="chartInstallments" class="chart"></div>
+        </div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>credit_card 5.75 亿，占 50.71%</div>
+        <div class="insight"><span class="dot green"></span>Apple Pay 平均每笔 1,282.94 元最高</div>
+        <div class="insight"><span class="dot orange"></span>信用卡/借记卡 1–12 期近似均匀，属合成数据特征</div>
+      </div>
+    </section>
+
+    <!-- 物流分析 -->
+    <section id="logistics" class="section">
+      <div class="section-head">
+        <h2>物流分析</h2>
+        <p>平均配送 7.76 天，其中运输 6.57 天；延迟订单 92,044 单（9.86%）。</p>
+      </div>
+      <div class="stage-grid">
+        <div class="stage"><div class="stage-label">下单 → 审核</div><div class="stage-val" id="stageApprove">0.19 天</div></div>
+        <div class="stage"><div class="stage-label">审核 → 交物流</div><div class="stage-val" id="stageCarrier">1.00 天</div></div>
+        <div class="stage"><div class="stage-label">交物流 → 送达</div><div class="stage-val" id="stageTransport">6.57 天</div></div>
+        <div class="stage"><div class="stage-label">平均总时长</div><div class="stage-val">7.76 天</div></div>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>配送天数分布</h3>
+          <div id="chartDelivery" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>延迟占比</h3>
+          <div id="chartLate" class="chart"></div>
+        </div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot green"></span>70% 以上订单在 5–10 天送达</div>
+        <div class="insight"><span class="dot red"></span>20 天以上订单 22,009 单（2.36%）</div>
+      </div>
+    </section>
+
+    <!-- 评价分析 -->
+    <section id="review" class="section">
+      <div class="section-head">
+        <h2>评价分析</h2>
+        <p>平均评分 4.03，差评率 17.25%；延迟送达订单平均只有 1.50 分，且全部是 1–2 星。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>评价评分分布</h3>
+          <div id="chartScores" class="chart"></div>
+        </div>
+        <div class="panel">
+          <h3>按时 vs 延迟送达的平均评分</h3>
+          <div id="chartLateScore" class="chart"></div>
+        </div>
+      </div>
+      <div class="insight-row">
+        <div class="insight"><span class="dot blue"></span>按时送达平均 4.31 分，差评率 8.21%</div>
+        <div class="insight"><span class="dot red"></span>延迟送达平均 1.50 分，差评率 100%</div>
+        <div class="insight"><span class="dot orange"></span>延迟是差评最强相关因素（合成数据中几乎完全对应）</div>
+      </div>
+    </section>
+
+    <!-- 数据模型 -->
+    <section id="model" class="section">
+      <div class="section-head">
+        <h2>数据模型</h2>
+        <p>8 张原始表 + 2 张分析事实表；默认只统计 delivered 订单。</p>
+      </div>
+      <div class="model-grid" id="model-grid"></div>
+      <div class="panel">
+        <h3>表关系</h3>
+        <pre class="relation">customers.customer_id        1 : 1  orders.customer_id          （订单级客户快照）
+customers.customer_unique_id 1 : N  orders                       （一个真实客户可有多单）
+orders.order_id              1 : N  order_items                  （订单 × 商品明细）
+products.product_id          1 : N  order_items
+sellers.seller_id            1 : N  order_items
+orders.order_id              1 : N  order_payments               （一单可多笔支付）
+orders.order_id              1 : 1  order_reviews                （已送达订单一条评价）
+customers/sellers.zip_prefix N : 1  geolocation.zip_code_prefix （geo 一个 zip 多行，需先去重）</pre>
+      </div>
+    </section>
+
+    <!-- SQL 展示 -->
+    <section id="sql" class="section">
+      <div class="section-head">
+        <h2>SQL 展示</h2>
+        <p>所有指标由 SQL 完成；下面 3 段是核心口径与窗口函数示例。</p>
+      </div>
+
+      <div class="panel">
+        <h3>1. 月度 GMV 环比（LAG 窗口函数）</h3>
+        <pre class="sql"><code>-- 目的：按月份算 GMV 的环比（本月 vs 上月）
+WITH m AS (
+  SELECT purchase_month, gmv, orders
+  FROM v_monthly_sales
+)
+SELECT purchase_month,
+       ROUND(gmv, 2) AS gmv,
+       orders,
+       -- LAG：取上一行的 GMV
+       ROUND(LAG(gmv) OVER (ORDER BY purchase_month), 2) AS prev_gmv,
+       -- 环比 = (本月 - 上月) / 上月 * 100
+       ROUND((gmv - LAG(gmv) OVER (ORDER BY purchase_month))
+             / LAG(gmv) OVER (ORDER BY purchase_month) * 100, 2) AS mom_pct
+FROM m
+ORDER BY purchase_month;</code></pre>
+        <p class="panel-desc">输出 84 行：每个月份一行，包含本月 GMV、上月 GMV、环比百分比。</p>
+      </div>
+
+      <div class="panel">
+        <h3>2. 品类 Pareto（SUM OVER 累计占比）</h3>
+        <pre class="sql"><code>-- 目的：看每个品类的 GMV 占比，以及从高到低的累计占比
+SELECT category,
+       ROUND(gmv, 2) AS gmv,
+       -- 占比 = 品类 GMV / 全部 GMV
+       ROUND(gmv / SUM(gmv) OVER (), 4) AS share,
+       -- 累计占比 = 从第一名到当前品类的 GMV 之和 / 全部 GMV
+       ROUND(SUM(gmv) OVER (ORDER BY gmv DESC) / SUM(gmv) OVER (), 4) AS cum_share
+FROM v_category_sales
+ORDER BY gmv DESC;</code></pre>
+        <p class="panel-desc">输出 7 行：electronics 占比 74.19%，前两名累计 85.43%。</p>
+      </div>
+
+      <div class="panel">
+        <h3>3. 各州延迟率</h3>
+        <pre class="sql"><code>-- 目的：统计每个州的订单数和延迟率
+SELECT customer_state AS state,
+       COUNT(*) AS orders,
+       -- is_late：送达时间晚于预计时间记为 1
+       ROUND(AVG(is_late) * 100, 2) AS late_rate_pct
+FROM fact_orders
+GROUP BY customer_state
+ORDER BY orders DESC;</code></pre>
+        <p class="panel-desc">输出 10 行：CA 234,813 单、延迟率 9.88%；各州延迟率均在 9.8%–10.0%。</p>
+      </div>
+    </section>
+
+    <!-- 关于项目 -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <h2>关于项目</h2>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <h3>数据说明</h3>
+          <p>美国电商合成数据集（2019–2025），8 个 CSV、约 729 万行。包含客户、订单、订单明细、商品、卖家、支付、评价、地理 8 类实体。</p>
+          <p class="muted">注意：这是合成数据（州 10 个、品类 7 个、品牌 8 个），复购率、延迟与差评关系等特征明显强于真实业务，仅用于方法展示，不应作为真实经营结论。</p>
+        </div>
+        <div class="panel">
+          <h3>技术栈</h3>
+          <div class="tags dark">
+            <span>MySQL 8.0</span><span>SQL（CTE / 窗口函数 / 聚合）</span>
+            <span>Python（pandas / pymysql）</span><span>matplotlib</span>
+            <span>HTML / CSS / JavaScript</span><span>ECharts 5</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>指标口径</h3>
+          <ul class="list">
+            <li>GMV = 已送达订单的 <code>SUM(order_items.price)</code></li>
+            <li>支付总额 = 商品价 + 运费 = <code>payment_value</code></li>
+            <li>price 已是成交价，<code>discount_rate</code> 不再重复相乘</li>
+            <li>客户数按 <code>customer_unique_id</code> 去重</li>
+            <li>取消订单不计入 GMV、配送时长和延迟率</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>项目局限</h3>
+          <ul class="list">
+            <li>没有浏览、加购、会话数据，做不了转化率/漏斗</li>
+            <li>评价只覆盖已送达订单（933,748 条）</li>
+            <li>geolocation 一个 zip 多行坐标，关联前需聚合</li>
+            <li>复购率 82.10%、延迟订单 100% 差评属于合成数据特征</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 总结分析 -->
+    <section id="summary" class="section">
+      <div class="section-head">
+        <h2>总结分析</h2>
+        <p>把前面的结果收拢成核心发现、行动建议和数据局限。</p>
+      </div>
+
+      <div class="summary-callout">
+        一句话结论：<strong>先用物流时效守住评价，再用分层运营守住高价值客户，最后用品类组合平衡规模与利润。</strong>
+      </div>
+
+      <div class="summary-grid">
+        <div class="panel">
+          <h3>一、核心发现</h3>
+          <ol class="summary-list">
+            <li><strong>规模：</strong>已送达订单 93.37 万单、GMV 9.11 亿元、客单价 975.22 元；2025 年 GMV 2.48 亿元，同比 +18.1%，每年 11–12 月是全年高峰。</li>
+            <li><strong>品类结构：</strong>electronics 贡献 74.2% GMV，但毛利率只有 18.2%；fashion 毛利率 62.5%、furniture 40.7%，呈“规模在电子、利润在时尚/家居”的结构。</li>
+            <li><strong>商品与价格带：</strong>1000 元以上商品以 18.1% 的明细数贡献 59.3% GMV；500 元以上合计 78.1%；Top 商品全部是 electronics。</li>
+            <li><strong>客户价值：</strong>276,017 个客户，复购率 82.10%（合成数据偏高）；重要价值客户 5.0 万人（18.1%），平均 5.93 单、消费 7,982 元；一般挽留 10.19 万人（36.9%）；重要保持 3.27 万人已 382 天未下单。</li>
+            <li><strong>卖家结构：</strong>500 个卖家，Top10 仅占 GMV 2.12%，高度分散，没有头部卖家依赖。</li>
+            <li><strong>区域：</strong>CA、TX、FL、NY 四州合计贡献 70.53% GMV；各州延迟率都在 9.8%–10.0%；WA 平均配送 9.12 天最长。</li>
+            <li><strong>支付：</strong>信用卡占支付金额 50.71%；分期只发生在信用卡/借记卡；Apple Pay 笔均 1,282.94 元最高。</li>
+            <li><strong>物流与评价：</strong>平均配送 7.76 天，延迟率 9.86%；按时订单平均 4.31 分、差评率 8.21%；延迟订单平均 1.50 分、差评率 100%，延迟是差评的最强相关因素。</li>
+          </ol>
+        </div>
+
+        <div class="panel">
+          <h3>二、行动建议（按优先级）</h3>
+          <table class="summary-table">
+            <thead>
+              <tr><th>优先级</th><th>方向</th><th>依据</th><th>建议</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="priority high">高</span></td>
+                <td>降低延迟</td>
+                <td>延迟 92,044 单，平均 1.50 分、差评率 100%</td>
+                <td>对高延迟环节预警，延迟订单主动补偿，优化 6.57 天的运输段</td>
+              </tr>
+              <tr>
+                <td><span class="priority high">高</span></td>
+                <td>客户召回</td>
+                <td>重要保持 3.27 万人 382 天未下单；重要挽留 1.70 万人 573 天未下单</td>
+                <td>按 RFM 分层发定向优惠券，优先唤回高消费、长时间未下单客户</td>
+              </tr>
+              <tr>
+                <td><span class="priority mid">中</span></td>
+                <td>品类利润</td>
+                <td>electronics 毛利率 18.2%，fashion 62.5%</td>
+                <td>用 electronics 引流，提高 fashion/furniture 的曝光和组合销售</td>
+              </tr>
+              <tr>
+                <td><span class="priority mid">中</span></td>
+                <td>区域仓配</td>
+                <td>CA/TX/FL/NY 占 70.53% GMV；WA 配送 9.12 天</td>
+                <td>核心州布局仓储，单独优化 WA 等远距离州的配送路线</td>
+              </tr>
+              <tr>
+                <td><span class="priority low">持续</span></td>
+                <td>高价商品</td>
+                <td>1000 元以上商品贡献 59.3% GMV</td>
+                <td>保障高价商品库存、售后和配送体验，降低退货与差评风险</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>三、数据局限与解读提醒</h3>
+        <ul class="list">
+          <li>本数据集是<strong>合成数据</strong>（州 10 个、品类 7 个、品牌 8 个）；复购率 82.10%、延迟订单 100% 差评等特征明显强于真实业务，仅用于方法展示。</li>
+          <li>GMV、配送时长、延迟率默认只统计 <code>delivered</code> 订单；66,252 个取消订单单独统计，未计入 GMV。</li>
+          <li>没有浏览、加购、会话数据，<strong>无法计算转化率和漏斗</strong>。</li>
+          <li>评价只覆盖已送达订单（933,748 条），评论内容未做 NLP 情感分析。</li>
+          <li>geolocation 一个 zip 有多行坐标，本项目地理分析按州汇总，未直接按 zip 关联。</li>
+          <li><code>price</code> 已是成交价，<code>discount_rate</code> 不再重复相乘；支付金额 = 商品价 + 运费。</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>E-Commerce Analytics Portfolio · MySQL + Python + ECharts</div>
+      <div>数据范围 2019-01 至 2025-12 · 仅已送达订单计入 GMV</div>
+    </footer>
+  </main>
+</div>
+
+<script src="assets/vendor/echarts.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

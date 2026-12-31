@@ -1,0 +1,58 @@
+[
+  {
+    "brand": "Vertex",
+    "orders": 235693,
+    "items": 262593,
+    "gmv": 141961380.28,
+    "avg_price": 540.61
+  },
+  {
+    "brand": "Orion",
+    "orders": 235787,
+    "items": 262615,
+    "gmv": 127582625.23,
+    "avg_price": 485.82
+  },
+  {
+    "brand": "Apex",
+    "orders": 223432,
+    "items": 247344,
+    "gmv": 124025580.29,
+    "avg_price": 501.43
+  },
+  {
+    "brand": "Nova",
+    "orders": 239097,
+    "items": 266469,
+    "gmv": 122427040.03,
+    "avg_price": 459.44
+  },
+  {
+    "brand": "Zenith",
+    "orders": 232332,
+    "items": 258275,
+    "gmv": 104716597.81,
+    "avg_price": 405.45
+  },
+  {
+    "brand": "Nimbus",
+    "orders": 227923,
+    "items": 252888,
+    "gmv": 102049551.15,
+    "avg_price": 403.54
+  },
+  {
+    "brand": "Crest",
+    "orders": 231946,
+    "items": 257924,
+    "gmv": 100881230.64,
+    "avg_price": 391.13
+  },
+  {
+    "brand": "Pulse",
+    "orders": 222212,
+    "items": 245979,
+    "gmv": 86966626.93,
+    "avg_price": 353.55
+  }
+]

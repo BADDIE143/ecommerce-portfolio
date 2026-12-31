@@ -1,0 +1,222 @@
+[
+  {
+    "seller_id": "db2a9dd9-bd20-430f-b133-628eac4f030e",
+    "items": 4195,
+    "gmv": 1962610.87,
+    "avg_price": 467.85,
+    "late_rate": 0.0934,
+    "seller_company_name": "Meyer-Roberts",
+    "seller_state": "NY",
+    "share": 0.00215526900329899,
+    "cum_share": 0.00215526900329899
+  },
+  {
+    "seller_id": "c0e29887-4950-4a94-9483-b4f0cf5c5bdc",
+    "items": 4142,
+    "gmv": 1947752.06,
+    "avg_price": 470.24,
+    "late_rate": 0.0995,
+    "seller_company_name": "Macdonald PLC",
+    "seller_state": "NY",
+    "share": 0.0021389515900468617,
+    "cum_share": 0.004294220593345851
+  },
+  {
+    "seller_id": "94eeadda-3ba2-49bd-abc6-9ddc520439b6",
+    "items": 4214,
+    "gmv": 1935593.95,
+    "avg_price": 459.32,
+    "late_rate": 0.0971,
+    "seller_company_name": "Mason-Cortez",
+    "seller_state": "IL",
+    "share": 0.0021255999888597655,
+    "cum_share": 0.006419820582205617
+  },
+  {
+    "seller_id": "59b0c0b4-2716-4581-b3f0-5dea54eef11e",
+    "items": 4092,
+    "gmv": 1927450.83,
+    "avg_price": 471.03,
+    "late_rate": 0.0997,
+    "seller_company_name": "Davis-Rhodes",
+    "seller_state": "TX",
+    "share": 0.002116657505969031,
+    "cum_share": 0.008536478088174648
+  },
+  {
+    "seller_id": "00c6e54e-1372-4d16-b4ac-94bd27aedbbb",
+    "items": 4165,
+    "gmv": 1924276.65,
+    "avg_price": 462.01,
+    "late_rate": 0.0951,
+    "seller_company_name": "Johnson Ltd",
+    "seller_state": "CA",
+    "share": 0.0021131717351168134,
+    "cum_share": 0.010649649823291462
+  },
+  {
+    "seller_id": "4bc06d3b-da05-4bd7-b130-74665bdd4df2",
+    "items": 4190,
+    "gmv": 1921635.43,
+    "avg_price": 458.62,
+    "late_rate": 0.0895,
+    "seller_company_name": "Erickson-Eaton",
+    "seller_state": "PA",
+    "share": 0.0021102712418586194,
+    "cum_share": 0.01275992106515008
+  },
+  {
+    "seller_id": "c61d1967-c6ad-42f3-b656-9d9aca51aead",
+    "items": 4122,
+    "gmv": 1914717.89,
+    "avg_price": 464.51,
+    "late_rate": 0.1,
+    "seller_company_name": "Dominguez-Thomas",
+    "seller_state": "FL",
+    "share": 0.002102674647052701,
+    "cum_share": 0.014862595712202782
+  },
+  {
+    "seller_id": "afd0dacb-435d-4741-9b8f-8a126d5621d2",
+    "items": 4175,
+    "gmv": 1914435.88,
+    "avg_price": 458.55,
+    "late_rate": 0.098,
+    "seller_company_name": "Figueroa, Murphy and Scott",
+    "seller_state": "TX",
+    "share": 0.0021023649537656054,
+    "cum_share": 0.016964960665968386
+  },
+  {
+    "seller_id": "f842f711-6bf2-41e0-b52d-faa8538dd226",
+    "items": 4233,
+    "gmv": 1914295.68,
+    "avg_price": 452.23,
+    "late_rate": 0.099,
+    "seller_company_name": "Wong, Byrd and Bennett",
+    "seller_state": "IL",
+    "share": 0.002102210991144241,
+    "cum_share": 0.019067171657112626
+  },
+  {
+    "seller_id": "6ffb0586-d952-4e25-9948-8d1728413292",
+    "items": 4359,
+    "gmv": 1913849.57,
+    "avg_price": 439.06,
+    "late_rate": 0.0943,
+    "seller_company_name": "Mcdonald, White and Buck",
+    "seller_state": "NY",
+    "share": 0.0021017210891113125,
+    "cum_share": 0.02116889274622394
+  },
+  {
+    "seller_id": "9a32f5b3-fb8f-4c69-9240-75a414a6c12b",
+    "items": 4132,
+    "gmv": 1911772.29,
+    "avg_price": 462.67,
+    "late_rate": 0.1004,
+    "seller_company_name": "Ferguson, Mason and Edwards",
+    "seller_state": "NY",
+    "share": 0.0020994398945741737,
+    "cum_share": 0.02326833264079811
+  },
+  {
+    "seller_id": "66a54426-8e17-467f-bebe-bc92289df5e5",
+    "items": 4159,
+    "gmv": 1906704.8,
+    "avg_price": 458.45,
+    "late_rate": 0.0962,
+    "seller_company_name": "Wallace, Carlson and Pitts",
+    "seller_state": "TX",
+    "share": 0.0020938749584533786,
+    "cum_share": 0.02536220759925149
+  },
+  {
+    "seller_id": "cff34287-7476-43ce-a1de-aa51bbb9c1c7",
+    "items": 4151,
+    "gmv": 1904273.42,
+    "avg_price": 458.75,
+    "late_rate": 0.0949,
+    "seller_company_name": "Allen-Watson",
+    "seller_state": "IL",
+    "share": 0.0020912049039716967,
+    "cum_share": 0.027453412503223185
+  },
+  {
+    "seller_id": "dd235ea6-05ec-49cb-a3ae-eb533a233076",
+    "items": 4187,
+    "gmv": 1900917.16,
+    "avg_price": 454.0,
+    "late_rate": 0.1013,
+    "seller_company_name": "Armstrong, Anderson and Kim",
+    "seller_state": "TX",
+    "share": 0.002087519179381263,
+    "cum_share": 0.029540931682604448
+  },
+  {
+    "seller_id": "2a3069f9-a45f-4487-aea1-5610aad874d9",
+    "items": 4230,
+    "gmv": 1900239.51,
+    "avg_price": 449.23,
+    "late_rate": 0.0877,
+    "seller_company_name": "Mcdonald-Mcdonald",
+    "seller_state": "NY",
+    "share": 0.0020867750084086006,
+    "cum_share": 0.03162770669101305
+  },
+  {
+    "seller_id": "bd04c57d-3adb-45c9-ba16-dcbd1dbf738b",
+    "items": 4179,
+    "gmv": 1899661.26,
+    "avg_price": 454.57,
+    "late_rate": 0.1019,
+    "seller_company_name": "Gibbs-Stevens",
+    "seller_state": "NY",
+    "share": 0.0020861399949577896,
+    "cum_share": 0.03371384668597084
+  },
+  {
+    "seller_id": "47142c7d-1bab-4e4b-b0b0-752bff675b09",
+    "items": 4123,
+    "gmv": 1898775.56,
+    "avg_price": 460.53,
+    "late_rate": 0.0866,
+    "seller_company_name": "Chan, Cox and Singh",
+    "seller_state": "CA",
+    "share": 0.00208516735092254,
+    "cum_share": 0.03579901403689338
+  },
+  {
+    "seller_id": "35c6e21b-71ba-4344-9a6d-8e2e5423f8d5",
+    "items": 4241,
+    "gmv": 1898399.9,
+    "avg_price": 447.63,
+    "late_rate": 0.1021,
+    "seller_company_name": "Sanders-Gardner",
+    "seller_state": "IL",
+    "share": 0.002084754814557764,
+    "cum_share": 0.037883768851451144
+  },
+  {
+    "seller_id": "8261440c-a848-4521-a424-76a4e201368c",
+    "items": 4282,
+    "gmv": 1898130.88,
+    "avg_price": 443.28,
+    "late_rate": 0.1142,
+    "seller_company_name": "Ryan, Brown and Figueroa",
+    "seller_state": "NY",
+    "share": 0.0020844593864236746,
+    "cum_share": 0.03996822823787482
+  },
+  {
+    "seller_id": "0bf8dedc-7368-4474-812b-3c430a04d1b0",
+    "items": 4134,
+    "gmv": 1896702.49,
+    "avg_price": 458.81,
+    "late_rate": 0.0992,
+    "seller_company_name": "Harmon-Terry",
+    "seller_state": "NY",
+    "share": 0.002082890779656699,
+    "cum_share": 0.042051119017531516
+  }
+]

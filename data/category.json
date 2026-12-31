@@ -1,0 +1,72 @@
+[
+  {
+    "category": "electronics",
+    "orders": 469466,
+    "items": 636233,
+    "gmv": 675627245.1,
+    "freight": 68378760.77,
+    "avg_price": 1061.92,
+    "share": 0.7419496556382159,
+    "cum_share": 0.7419496556382159
+  },
+  {
+    "category": "furniture",
+    "orders": 170479,
+    "items": 184558,
+    "gmv": 102301066.3,
+    "freight": 22127827.25,
+    "avg_price": 554.3,
+    "share": 0.11234336901477819,
+    "cum_share": 0.8542930246529941
+  },
+  {
+    "category": "fashion",
+    "orders": 357636,
+    "items": 446008,
+    "gmv": 63796005.21,
+    "freight": 47627357.68,
+    "avg_price": 143.04,
+    "share": 0.07005848926303657,
+    "cum_share": 0.9243515139160307
+  },
+  {
+    "category": "home_goods",
+    "orders": 260447,
+    "items": 295559,
+    "gmv": 31772024.51,
+    "freight": 31910059.28,
+    "avg_price": 107.5,
+    "share": 0.034890899997134316,
+    "cum_share": 0.959242413913165
+  },
+  {
+    "category": "auto",
+    "orders": 71467,
+    "items": 73712,
+    "gmv": 19875727.54,
+    "freight": 8245654.58,
+    "avg_price": 269.64,
+    "share": 0.02182681250765623,
+    "cum_share": 0.9810692264208213
+  },
+  {
+    "category": "toys",
+    "orders": 205526,
+    "items": 234241,
+    "gmv": 11840771.83,
+    "freight": 25056672.27,
+    "avg_price": 50.55,
+    "share": 0.0130031117683226,
+    "cum_share": 0.9940723381891439
+  },
+  {
+    "category": "books",
+    "orders": 169845,
+    "items": 183776,
+    "gmv": 5397791.87,
+    "freight": 19666891.71,
+    "avg_price": 29.37,
+    "share": 0.0059276618108562145,
+    "cum_share": 1.0
+  }
+]

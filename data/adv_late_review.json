@@ -1,0 +1,14 @@
+[
+  {
+    "is_late": 0,
+    "reviews": 841704,
+    "avg_score": 4.31,
+    "bad_rate": 0.0821
+  },
+  {
+    "is_late": 1,
+    "reviews": 92044,
+    "avg_score": 1.5,
+    "bad_rate": 1.0
+  }
+]

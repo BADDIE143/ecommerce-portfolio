@@ -1,0 +1,62 @@
+[
+  {
+    "installments": 1,
+    "payments": 546507,
+    "amount": 483596093.43
+  },
+  {
+    "installments": 2,
+    "payments": 47928,
+    "amount": 59030176.59
+  },
+  {
+    "installments": 3,
+    "payments": 47895,
+    "amount": 59268713.06
+  },
+  {
+    "installments": 4,
+    "payments": 47713,
+    "amount": 59101962.25
+  },
+  {
+    "installments": 5,
+    "payments": 47816,
+    "amount": 58766979.39
+  },
+  {
+    "installments": 6,
+    "payments": 47811,
+    "amount": 59112546.0
+  },
+  {
+    "installments": 7,
+    "payments": 47556,
+    "amount": 58366292.18
+  },
+  {
+    "installments": 8,
+    "payments": 47670,
+    "amount": 58527057.41
+  },
+  {
+    "installments": 9,
+    "payments": 48060,
+    "amount": 59173538.67
+  },
+  {
+    "installments": 10,
+    "payments": 47932,
+    "amount": 59569949.7
+  },
+  {
+    "installments": 11,
+    "payments": 48169,
+    "amount": 59934745.21
+  },
+  {
+    "installments": 12,
+    "payments": 48084,
+    "amount": 59175802.01
+  }
+]

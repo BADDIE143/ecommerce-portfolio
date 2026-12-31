@@ -1,0 +1,70 @@
+[
+  {
+    "orders": 1,
+    "customers": 49406
+  },
+  {
+    "orders": 2,
+    "customers": 59577
+  },
+  {
+    "orders": 3,
+    "customers": 55379
+  },
+  {
+    "orders": 4,
+    "customers": 42562
+  },
+  {
+    "orders": 5,
+    "customers": 29178
+  },
+  {
+    "orders": 6,
+    "customers": 18094
+  },
+  {
+    "orders": 7,
+    "customers": 10579
+  },
+  {
+    "orders": 8,
+    "customers": 5676
+  },
+  {
+    "orders": 9,
+    "customers": 2878
+  },
+  {
+    "orders": 10,
+    "customers": 1505
+  },
+  {
+    "orders": 11,
+    "customers": 632
+  },
+  {
+    "orders": 12,
+    "customers": 321
+  },
+  {
+    "orders": 13,
+    "customers": 132
+  },
+  {
+    "orders": 14,
+    "customers": 62
+  },
+  {
+    "orders": 15,
+    "customers": 29
+  },
+  {
+    "orders": 16,
+    "customers": 6
+  },
+  {
+    "orders": 17,
+    "customers": 1
+  }
+]

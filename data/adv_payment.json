@@ -1,0 +1,58 @@
+[
+  {
+    "payment_type": "credit_card",
+    "orders": 477952,
+    "payments": 500504,
+    "amount": 574911247.56,
+    "avg_payment": 1148.66,
+    "share": 0.5071446270011404
+  },
+  {
+    "payment_type": "paypal",
+    "orders": 163067,
+    "payments": 169176,
+    "amount": 179587740.44,
+    "avg_payment": 1061.54,
+    "share": 0.158419161263524
+  },
+  {
+    "payment_type": "apple_pay",
+    "orders": 85880,
+    "payments": 85880,
+    "amount": 110178783.96,
+    "avg_payment": 1282.94,
+    "share": 0.09719165963786773
+  },
+  {
+    "payment_type": "bank_transfer",
+    "orders": 90460,
+    "payments": 90460,
+    "amount": 87541229.62,
+    "avg_payment": 967.73,
+    "share": 0.07722246595675229
+  },
+  {
+    "payment_type": "voucher",
+    "orders": 111663,
+    "payments": 115115,
+    "amount": 85303106.44,
+    "avg_payment": 741.03,
+    "share": 0.07524815748719108
+  },
+  {
+    "payment_type": "debit_card",
+    "orders": 85098,
+    "payments": 85098,
+    "amount": 82144313.63,
+    "avg_payment": 965.29,
+    "share": 0.07246170165039838
+  },
+  {
+    "payment_type": "boleto",
+    "orders": 26908,
+    "payments": 26908,
+    "amount": 13957434.25,
+    "avg_payment": 518.71,
+    "share": 0.01231222700312618
+  }
+]

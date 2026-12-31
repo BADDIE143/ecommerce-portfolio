@@ -1,0 +1,674 @@
+[
+  {
+    "purchase_month": "2019-01",
+    "orders": 6065,
+    "gmv": 5275825.23,
+    "freight": 1474602.36,
+    "order_total": 6750427.59,
+    "aov": 869.88
+  },
+  {
+    "purchase_month": "2019-02",
+    "orders": 6163,
+    "gmv": 5289130.67,
+    "freight": 1470515.91,
+    "order_total": 6759646.58,
+    "aov": 858.21
+  },
+  {
+    "purchase_month": "2019-03",
+    "orders": 6435,
+    "gmv": 5612032.61,
+    "freight": 1535935.08,
+    "order_total": 7147967.69,
+    "aov": 872.11
+  },
+  {
+    "purchase_month": "2019-04",
+    "orders": 6067,
+    "gmv": 5139199.08,
+    "freight": 1462567.31,
+    "order_total": 6601766.39,
+    "aov": 847.07
+  },
+  {
+    "purchase_month": "2019-05",
+    "orders": 10329,
+    "gmv": 7014907.48,
+    "freight": 2487384.09,
+    "order_total": 9502291.57,
+    "aov": 679.15
+  },
+  {
+    "purchase_month": "2019-06",
+    "orders": 6439,
+    "gmv": 5416664.08,
+    "freight": 1542271.36,
+    "order_total": 6958935.44,
+    "aov": 841.23
+  },
+  {
+    "purchase_month": "2019-07",
+    "orders": 10098,
+    "gmv": 7137256.01,
+    "freight": 2428970.4,
+    "order_total": 9566226.41,
+    "aov": 706.8
+  },
+  {
+    "purchase_month": "2019-08",
+    "orders": 10473,
+    "gmv": 7432424.24,
+    "freight": 2511132.18,
+    "order_total": 9943556.42,
+    "aov": 709.67
+  },
+  {
+    "purchase_month": "2019-09",
+    "orders": 6276,
+    "gmv": 5447430.5,
+    "freight": 1510639.9,
+    "order_total": 6958070.4,
+    "aov": 867.98
+  },
+  {
+    "purchase_month": "2019-10",
+    "orders": 6022,
+    "gmv": 5282491.96,
+    "freight": 1430605.96,
+    "order_total": 6713097.92,
+    "aov": 877.2
+  },
+  {
+    "purchase_month": "2019-11",
+    "orders": 16535,
+    "gmv": 23196770.56,
+    "freight": 3950663.9,
+    "order_total": 27147434.46,
+    "aov": 1402.89
+  },
+  {
+    "purchase_month": "2019-12",
+    "orders": 16257,
+    "gmv": 23380014.26,
+    "freight": 3900313.45,
+    "order_total": 27280327.71,
+    "aov": 1438.15
+  },
+  {
+    "purchase_month": "2020-01",
+    "orders": 2420,
+    "gmv": 2137370.76,
+    "freight": 588313.12,
+    "order_total": 2725683.88,
+    "aov": 883.21
+  },
+  {
+    "purchase_month": "2020-02",
+    "orders": 2476,
+    "gmv": 2080497.73,
+    "freight": 594917.42,
+    "order_total": 2675415.15,
+    "aov": 840.27
+  },
+  {
+    "purchase_month": "2020-03",
+    "orders": 2540,
+    "gmv": 2131196.25,
+    "freight": 598883.92,
+    "order_total": 2730080.17,
+    "aov": 839.05
+  },
+  {
+    "purchase_month": "2020-04",
+    "orders": 2489,
+    "gmv": 2125279.37,
+    "freight": 588019.34,
+    "order_total": 2713298.71,
+    "aov": 853.87
+  },
+  {
+    "purchase_month": "2020-05",
+    "orders": 4355,
+    "gmv": 2926996.23,
+    "freight": 1063855.26,
+    "order_total": 3990851.49,
+    "aov": 672.1
+  },
+  {
+    "purchase_month": "2020-06",
+    "orders": 2475,
+    "gmv": 2135857.83,
+    "freight": 596873.65,
+    "order_total": 2732731.48,
+    "aov": 862.97
+  },
+  {
+    "purchase_month": "2020-07",
+    "orders": 4299,
+    "gmv": 3030037.23,
+    "freight": 1035337.4,
+    "order_total": 4065374.63,
+    "aov": 704.82
+  },
+  {
+    "purchase_month": "2020-08",
+    "orders": 4254,
+    "gmv": 3017579.9,
+    "freight": 1018796.86,
+    "order_total": 4036376.76,
+    "aov": 709.35
+  },
+  {
+    "purchase_month": "2020-09",
+    "orders": 2492,
+    "gmv": 2181589.05,
+    "freight": 605686.82,
+    "order_total": 2787275.87,
+    "aov": 875.44
+  },
+  {
+    "purchase_month": "2020-10",
+    "orders": 2526,
+    "gmv": 2099849.67,
+    "freight": 598917.74,
+    "order_total": 2698767.41,
+    "aov": 831.29
+  },
+  {
+    "purchase_month": "2020-11",
+    "orders": 6521,
+    "gmv": 9316352.11,
+    "freight": 1552301.86,
+    "order_total": 10868653.97,
+    "aov": 1428.67
+  },
+  {
+    "purchase_month": "2020-12",
+    "orders": 6104,
+    "gmv": 8831267.72,
+    "freight": 1459805.2,
+    "order_total": 10291072.92,
+    "aov": 1446.8
+  },
+  {
+    "purchase_month": "2021-01",
+    "orders": 2701,
+    "gmv": 2335994.94,
+    "freight": 649844.06,
+    "order_total": 2985839.0,
+    "aov": 864.86
+  },
+  {
+    "purchase_month": "2021-02",
+    "orders": 2506,
+    "gmv": 2118217.76,
+    "freight": 595310.7,
+    "order_total": 2713528.46,
+    "aov": 845.26
+  },
+  {
+    "purchase_month": "2021-03",
+    "orders": 2437,
+    "gmv": 2140692.1,
+    "freight": 591402.42,
+    "order_total": 2732094.52,
+    "aov": 878.41
+  },
+  {
+    "purchase_month": "2021-04",
+    "orders": 2548,
+    "gmv": 2247910.89,
+    "freight": 601487.11,
+    "order_total": 2849398.0,
+    "aov": 882.23
+  },
+  {
+    "purchase_month": "2021-05",
+    "orders": 4274,
+    "gmv": 2828990.36,
+    "freight": 1016936.37,
+    "order_total": 3845926.73,
+    "aov": 661.91
+  },
+  {
+    "purchase_month": "2021-06",
+    "orders": 2511,
+    "gmv": 2258505.76,
+    "freight": 597980.97,
+    "order_total": 2856486.73,
+    "aov": 899.44
+  },
+  {
+    "purchase_month": "2021-07",
+    "orders": 4215,
+    "gmv": 2995710.15,
+    "freight": 1002094.51,
+    "order_total": 3997804.66,
+    "aov": 710.73
+  },
+  {
+    "purchase_month": "2021-08",
+    "orders": 4177,
+    "gmv": 2908572.61,
+    "freight": 983826.95,
+    "order_total": 3892399.56,
+    "aov": 696.33
+  },
+  {
+    "purchase_month": "2021-09",
+    "orders": 2330,
+    "gmv": 2003225.04,
+    "freight": 552982.16,
+    "order_total": 2556207.2,
+    "aov": 859.75
+  },
+  {
+    "purchase_month": "2021-10",
+    "orders": 2471,
+    "gmv": 1992305.99,
+    "freight": 581330.64,
+    "order_total": 2573636.63,
+    "aov": 806.28
+  },
+  {
+    "purchase_month": "2021-11",
+    "orders": 6469,
+    "gmv": 9141532.23,
+    "freight": 1540463.66,
+    "order_total": 10681995.89,
+    "aov": 1413.13
+  },
+  {
+    "purchase_month": "2021-12",
+    "orders": 6404,
+    "gmv": 8919165.93,
+    "freight": 1504723.21,
+    "order_total": 10423889.14,
+    "aov": 1392.75
+  },
+  {
+    "purchase_month": "2022-01",
+    "orders": 6364,
+    "gmv": 5439530.66,
+    "freight": 1517095.26,
+    "order_total": 6956625.92,
+    "aov": 854.73
+  },
+  {
+    "purchase_month": "2022-02",
+    "orders": 6192,
+    "gmv": 5266149.2,
+    "freight": 1482239.32,
+    "order_total": 6748388.52,
+    "aov": 850.48
+  },
+  {
+    "purchase_month": "2022-03",
+    "orders": 5956,
+    "gmv": 5121969.12,
+    "freight": 1404195.23,
+    "order_total": 6526164.35,
+    "aov": 859.97
+  },
+  {
+    "purchase_month": "2022-04",
+    "orders": 6530,
+    "gmv": 5516454.67,
+    "freight": 1547241.05,
+    "order_total": 7063695.72,
+    "aov": 844.79
+  },
+  {
+    "purchase_month": "2022-05",
+    "orders": 10544,
+    "gmv": 7017362.14,
+    "freight": 2504836.78,
+    "order_total": 9522198.92,
+    "aov": 665.53
+  },
+  {
+    "purchase_month": "2022-06",
+    "orders": 6151,
+    "gmv": 5334769.39,
+    "freight": 1475658.36,
+    "order_total": 6810427.75,
+    "aov": 867.3
+  },
+  {
+    "purchase_month": "2022-07",
+    "orders": 10777,
+    "gmv": 7498804.5,
+    "freight": 2568159.35,
+    "order_total": 10066963.85,
+    "aov": 695.82
+  },
+  {
+    "purchase_month": "2022-08",
+    "orders": 10027,
+    "gmv": 7065649.14,
+    "freight": 2410180.51,
+    "order_total": 9475829.65,
+    "aov": 704.66
+  },
+  {
+    "purchase_month": "2022-09",
+    "orders": 6227,
+    "gmv": 5373582.71,
+    "freight": 1502501.66,
+    "order_total": 6876084.37,
+    "aov": 862.95
+  },
+  {
+    "purchase_month": "2022-10",
+    "orders": 6384,
+    "gmv": 5487246.1,
+    "freight": 1532247.4,
+    "order_total": 7019493.5,
+    "aov": 859.53
+  },
+  {
+    "purchase_month": "2022-11",
+    "orders": 15770,
+    "gmv": 22291086.55,
+    "freight": 3744825.86,
+    "order_total": 26035912.41,
+    "aov": 1413.51
+  },
+  {
+    "purchase_month": "2022-12",
+    "orders": 16580,
+    "gmv": 23474004.39,
+    "freight": 3958729.32,
+    "order_total": 27432733.71,
+    "aov": 1415.8
+  },
+  {
+    "purchase_month": "2023-01",
+    "orders": 9343,
+    "gmv": 8083880.02,
+    "freight": 2241366.99,
+    "order_total": 10325247.01,
+    "aov": 865.23
+  },
+  {
+    "purchase_month": "2023-02",
+    "orders": 9510,
+    "gmv": 8185707.39,
+    "freight": 2299474.81,
+    "order_total": 10485182.2,
+    "aov": 860.75
+  },
+  {
+    "purchase_month": "2023-03",
+    "orders": 9181,
+    "gmv": 7903939.48,
+    "freight": 2187021.36,
+    "order_total": 10090960.84,
+    "aov": 860.9
+  },
+  {
+    "purchase_month": "2023-04",
+    "orders": 9641,
+    "gmv": 8286508.87,
+    "freight": 2341463.41,
+    "order_total": 10627972.28,
+    "aov": 859.51
+  },
+  {
+    "purchase_month": "2023-05",
+    "orders": 15032,
+    "gmv": 10158558.28,
+    "freight": 3615048.74,
+    "order_total": 13773607.02,
+    "aov": 675.8
+  },
+  {
+    "purchase_month": "2023-06",
+    "orders": 9364,
+    "gmv": 8052885.04,
+    "freight": 2250082.68,
+    "order_total": 10302967.72,
+    "aov": 859.98
+  },
+  {
+    "purchase_month": "2023-07",
+    "orders": 16117,
+    "gmv": 11309313.66,
+    "freight": 3842322.49,
+    "order_total": 15151636.15,
+    "aov": 701.7
+  },
+  {
+    "purchase_month": "2023-08",
+    "orders": 15085,
+    "gmv": 10690726.26,
+    "freight": 3599865.63,
+    "order_total": 14290591.89,
+    "aov": 708.7
+  },
+  {
+    "purchase_month": "2023-09",
+    "orders": 9442,
+    "gmv": 8092168.82,
+    "freight": 2281618.76,
+    "order_total": 10373787.58,
+    "aov": 857.04
+  },
+  {
+    "purchase_month": "2023-10",
+    "orders": 9484,
+    "gmv": 8170563.19,
+    "freight": 2279479.57,
+    "order_total": 10450042.76,
+    "aov": 861.51
+  },
+  {
+    "purchase_month": "2023-11",
+    "orders": 23723,
+    "gmv": 33683042.92,
+    "freight": 5647626.89,
+    "order_total": 39330669.81,
+    "aov": 1419.85
+  },
+  {
+    "purchase_month": "2023-12",
+    "orders": 25167,
+    "gmv": 35770950.77,
+    "freight": 6003488.36,
+    "order_total": 41774439.13,
+    "aov": 1421.34
+  },
+  {
+    "purchase_month": "2024-01",
+    "orders": 12188,
+    "gmv": 10621340.29,
+    "freight": 2924563.83,
+    "order_total": 13545904.12,
+    "aov": 871.46
+  },
+  {
+    "purchase_month": "2024-02",
+    "orders": 12620,
+    "gmv": 10778349.11,
+    "freight": 3008903.27,
+    "order_total": 13787252.38,
+    "aov": 854.07
+  },
+  {
+    "purchase_month": "2024-03",
+    "orders": 12883,
+    "gmv": 11031783.01,
+    "freight": 3093596.55,
+    "order_total": 14125379.56,
+    "aov": 856.31
+  },
+  {
+    "purchase_month": "2024-04",
+    "orders": 12110,
+    "gmv": 10588363.37,
+    "freight": 2917572.65,
+    "order_total": 13505936.02,
+    "aov": 874.35
+  },
+  {
+    "purchase_month": "2024-05",
+    "orders": 20643,
+    "gmv": 13782864.41,
+    "freight": 4895008.35,
+    "order_total": 18677872.76,
+    "aov": 667.68
+  },
+  {
+    "purchase_month": "2024-06",
+    "orders": 12597,
+    "gmv": 10755195.83,
+    "freight": 3031434.2,
+    "order_total": 13786630.03,
+    "aov": 853.79
+  },
+  {
+    "purchase_month": "2024-07",
+    "orders": 20172,
+    "gmv": 14109169.89,
+    "freight": 4816312.84,
+    "order_total": 18925482.73,
+    "aov": 699.44
+  },
+  {
+    "purchase_month": "2024-08",
+    "orders": 21115,
+    "gmv": 14762421.29,
+    "freight": 5043649.9,
+    "order_total": 19806071.19,
+    "aov": 699.14
+  },
+  {
+    "purchase_month": "2024-09",
+    "orders": 12569,
+    "gmv": 10737601.63,
+    "freight": 3011393.58,
+    "order_total": 13748995.21,
+    "aov": 854.29
+  },
+  {
+    "purchase_month": "2024-10",
+    "orders": 11950,
+    "gmv": 10214339.48,
+    "freight": 2874015.71,
+    "order_total": 13088355.19,
+    "aov": 854.76
+  },
+  {
+    "purchase_month": "2024-11",
+    "orders": 33008,
+    "gmv": 46539784.1,
+    "freight": 7821363.02,
+    "order_total": 54361147.12,
+    "aov": 1409.95
+  },
+  {
+    "purchase_month": "2024-12",
+    "orders": 32510,
+    "gmv": 45964394.82,
+    "freight": 7723577.0,
+    "order_total": 53687971.82,
+    "aov": 1413.85
+  },
+  {
+    "purchase_month": "2025-01",
+    "orders": 15213,
+    "gmv": 12833880.82,
+    "freight": 3584966.18,
+    "order_total": 16418847.0,
+    "aov": 843.61
+  },
+  {
+    "purchase_month": "2025-02",
+    "orders": 15751,
+    "gmv": 13525728.88,
+    "freight": 3768219.67,
+    "order_total": 17293948.55,
+    "aov": 858.72
+  },
+  {
+    "purchase_month": "2025-03",
+    "orders": 15959,
+    "gmv": 13688314.97,
+    "freight": 3818376.55,
+    "order_total": 17506691.52,
+    "aov": 857.72
+  },
+  {
+    "purchase_month": "2025-04",
+    "orders": 15047,
+    "gmv": 12903407.18,
+    "freight": 3632258.62,
+    "order_total": 16535665.8,
+    "aov": 857.54
+  },
+  {
+    "purchase_month": "2025-05",
+    "orders": 26137,
+    "gmv": 17436147.8,
+    "freight": 6209789.04,
+    "order_total": 23645936.84,
+    "aov": 667.11
+  },
+  {
+    "purchase_month": "2025-06",
+    "orders": 15657,
+    "gmv": 13451540.94,
+    "freight": 3790482.98,
+    "order_total": 17242023.92,
+    "aov": 859.14
+  },
+  {
+    "purchase_month": "2025-07",
+    "orders": 25203,
+    "gmv": 17519962.51,
+    "freight": 6011106.07,
+    "order_total": 23531068.58,
+    "aov": 695.15
+  },
+  {
+    "purchase_month": "2025-08",
+    "orders": 26421,
+    "gmv": 18643294.64,
+    "freight": 6301661.6,
+    "order_total": 24944956.24,
+    "aov": 705.62
+  },
+  {
+    "purchase_month": "2025-09",
+    "orders": 15188,
+    "gmv": 13094488.72,
+    "freight": 3628041.0,
+    "order_total": 16722529.72,
+    "aov": 862.16
+  },
+  {
+    "purchase_month": "2025-10",
+    "orders": 15453,
+    "gmv": 13313659.97,
+    "freight": 3708810.19,
+    "order_total": 17022470.16,
+    "aov": 861.56
+  },
+  {
+    "purchase_month": "2025-11",
+    "orders": 42228,
+    "gmv": 59618402.37,
+    "freight": 10098255.99,
+    "order_total": 69716658.36,
+    "aov": 1411.82
+  },
+  {
+    "purchase_month": "2025-12",
+    "orders": 29382,
+    "gmv": 41892498.77,
+    "freight": 6837401.71,
+    "order_total": 48729900.48,
+    "aov": 1425.79
+  }
+]
